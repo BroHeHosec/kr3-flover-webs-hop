@@ -1,0 +1,291 @@
+/* =========================================
+   АДАПТИВНЫЕ СТИЛИ (Mobile First)
+   Здесь только медиазапросы от меньшего к большему
+   ========================================= */
+
+/* --- Планшеты (от 768px) --- */
+/* --- Планшеты (от 768px) --- */
+@media (min-width: 768px) {
+  /* Шапка */
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    height: 80px;
+    padding: 0 40px;
+  }
+
+  .main-nav ul {
+    gap: 25px;
+  }
+
+  .main-nav a {
+    font-size: 16px;
+  }
+
+  .btn-header {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+
+  /* Главный баннер */
+  .hero-inner {
+    flex-direction: row;
+    text-align: left;
+    gap: 50px;
+  }
+
+  .hero-buttons {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .badge {
+    font-size: 14px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  /* ИСПРАВЛЕНИЕ КАРТИНКИ В БАННЕРЕ */
+  .hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-image img {
+    max-height: 500px; 
+    width: 100%;
+    object-fit: cover; 
+    border-radius: 20px;
+  }
+
+  /* Преимущества (2 колонки) */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    text-align: left;
+  }
+  
+  .feature-image-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .feature-image-bottom img {
+    max-height: 200px;
+    object-fit: contain;
+    mix-blend-mode: darken;
+    filter: contrast(1.5) brightness(1.1);
+  }
+
+  /* Каталог (2 колонки) */
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Подвал (2 колонки) */
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 40px;
+  }
+
+  /* ВОЗВРАЩАЕМ ДИНАМИКУ ДЛЯ ССЫЛОК В ПОДВАЛЕ */
+  .footer-col ul li {
+    overflow: visible; /* Разрешаем выезд за границы */
+  }
+
+  .footer-col ul a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+
+  .footer-col ul a:hover {
+    color: #f2b8c6 !important;
+    transform: translateX(8px);
+  }
+
+  .footer-col ul a::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #f2b8c6;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .footer-col ul a:hover::before {
+    opacity: 1;
+    left: -8px;
+  }
+
+  /* Фильтры каталога в строку */
+  .catalog-controls .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .search-input {
+    width: auto;
+    flex: 1;
+  }
+
+  .filters {
+    flex-direction: row;
+  }
+
+  .filter-select {
+    width: auto;
+  }
+
+  /* Контакты */
+  .contacts-container {
+    flex-direction: row;
+  }
+
+  .contact-map {
+    min-height: 400px;
+  }
+
+  .social-buttons {
+    flex-direction: row;
+  }
+
+  .btn-social {
+    padding: 8px 16px;
+  }
+
+  /* Форма доставки (2 колонки) */
+  .form-row {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+/* --- Десктоп (от 1024px) --- */
+@media (min-width: 1024px) {
+  /* Преимущества (3 колонки + картинки) */
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
+    text-align: center;
+  }
+
+  .feature-image-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .feature-image-top img {
+    max-height: 250px;
+    object-fit: contain;
+    mix-blend-mode: darken;
+    filter: contrast(1.5) brightness(1.1);
+  }
+
+  /* Каталог (3 колонки) */
+  .catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Подвал (4 колонки) */
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+  }
+
+  /* Контакты в 2 колонки */
+  .contacts-container {
+    display: flex;
+    align-items: stretch; 
+    gap: 30px;
+  }
+
+  .contact-info-card {
+    flex: 1;
+    padding: 40px;
+  }
+
+  .contact-map {
+    flex: 1;
+  }
+
+  /* Доставка в 2 колонки */
+  .delivery-section {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: flex-start;
+    margin: 60px auto;
+  }
+
+  .delivery-info {
+    flex: 1;
+    position: sticky;
+    top: 100px; 
+  }
+
+  .delivery-info h1 {
+    font-size: 42px;
+  }
+
+  .form-container {
+    flex: 1.2;
+    padding: 40px;
+  }
+
+  .contact-info-card h3 {
+    font-size: 24px;
+  }
+
+  .contact-text h4 {
+    font-size: 16px;
+  }
+
+  .contact-text p, .contact-text a {
+    font-size: 15px;
+  }
+}
+
+/* --- Большие экраны (от 1200px) --- */
+@media (min-width: 1200px) {
+  /* Если понадобятся специфичные стили для широких мониторов */
+}
+
+/* Возвращаем анимацию для ПК */
+@media (min-width: 768px) {
+  .footer-col ul a {
+    transition: all 0.3s ease;
+  }
+  .footer-col ul a:hover {
+    color: #f2b8c6 !important; 
+    transform: translateX(8px) !important; 
+  }
+  .footer-col ul a::before {
+    content: '';
+    position: absolute;
+    left: -15px; 
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: #f2b8c6;
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+  .footer-col ul a:hover::before {
+    opacity: 1; 
+    left: -8px; 
+  }
+}
