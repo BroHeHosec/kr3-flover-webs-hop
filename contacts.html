@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Flora</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">🌸 Flora</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html" class="active">Контакты</a></li>
+          <li><a href="#" class="btn-header">Корзина (0)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <!-- БЛОК "КАК НАС НАЙТИ" -->
+    <section class="contacts-section">
+      <div class="section-title">
+        <h2>Как нас найти</h2>
+        <p>Мы всегда рады помочь вам и подобрать идеальный букет.</p>
+      </div>
+
+      <div class="contacts-container">
+        <!-- Левая колонка: Контактная информация -->
+        <div class="contact-info-card">
+          <h3>Контактная информация</h3>
+          
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <h4>Адрес магазина</h4>
+              <p>Москва, ул. Цветочная, 15</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-text">
+              <h4>Телефон</h4>
+              <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-text">
+              <h4>Электронная почта</h4>
+              <p><a href="mailto:hello@flora.ru">hello@flora.ru</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕒</div>
+            <div class="contact-text">
+              <h4>Режим работы</h4>
+              <p>Ежедневно, 09:00–21:00</p>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <h4>Способы связи</h4>
+            <div class="social-buttons">
+              <a href="#" class="btn-social">Чат на сайте</a>
+              <a href="#" class="btn-social">Telegram</a>
+              <a href="#" class="btn-social">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая колонка: Карта -->
+        <div class="contact-map">
+          <!-- Вставка Яндекс.Карты (Москва, ВДНХ для примера) -->
+          <iframe src="https://yandex.ru/map-widget/v1/?ll=37.632893%2C55.825710&z=14&pt=37.632893,55.825710,pm2rdl" 
+                  width="100%" height="100%" frameborder="0" allowfullscreen="true">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- БЛОК С ЧАСТЫМИ ВОПРОСАМИ (АККОРДЕОН) -->
+    <section class="faq-section">
+      <div class="section-title">
+        <h2>Частые вопросы</h2>
+        <p>Ответы на то, что чаще всего спрашивают наши клиенты.</p>
+      </div>
+
+      <div class="faq-container">
+        
+        <!-- Вопрос 1 (Открыт по умолчанию) -->
+        <div class="faq-item active">
+          <button class="faq-question">
+            Как сохранить букет свежим как можно дольше?
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Чтобы цветы радовали вас как можно дольше, мы рекомендуем:</p>
+            <ul>
+              <li><strong>Подрежьте стебли:</strong> острым ножом под углом 45 градусов перед тем, как поставить в воду.</li>
+              <li><strong>Меняйте воду:</strong> каждые 24 часа, добавляя специальную подкормку для цветов (мы кладем её в каждый букет).</li>
+              <li><strong>Избегайте сквозняков:</strong> не ставьте вазу рядом с отопительными приборами, под прямыми солнечными лучами или рядом с фруктами (они выделяют газ, ускоряющий увядание).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Вопрос 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Можно ли заказать доставку цветов на конкретное время?
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Да, при оформлении заказа вы можете выбрать удобный интервал доставки (с точностью до 2 часов). Если вам нужна срочная доставка ко времени (например, на 8 утра к 8 Марта), пожалуйста, укажите это в комментарии к заказу, и наш менеджер свяжется с вами для подтверждения.</p>
+          </div>
+        </div>
+
+        <!-- Вопрос 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Что делать, если цветы из букета завяли слишком быстро?
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Мы гарантируем свежесть наших букетов минимум 3 дня (при соблюдении рекомендаций по уходу). Если цветы завяли раньше, пожалуйста, пришлите фото букета нашему менеджеру в течение 48 часов после получения. Мы заменим букет на новый или вернем деньги.</p>
+          </div>
+        </div>
+
+        <!-- Вопрос 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Можно ли изменить или отменить заказ?
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Вы можете отменить или изменить заказ не позднее чем за 12 часов до начала выбранного интервала доставки. Свяжитесь с нами по телефону или в мессенджерах, и мы все исправим.</p>
+          </div>
+        </div>
+
+        <!-- Вопрос 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Есть ли у вас корпоративные скидки?
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Да, мы работаем с компаниями по договору. Для регулярных заказов (оформление офиса, поздравления сотрудников) действуют специальные условия и скидки. Напишите нам на почту, и мы подготовим индивидуальное предложение.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">🌸 Flora</a>
+        <p>Создаем настроение с помощью цветов. Свежие букеты каждый день с доставкой по Москве.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">🏠 Главная</a></li>
+          <li><a href="catalog.html">🧺 Каталог</a></li>
+          <li><a href="delivery.html">🚗 Доставка</a></li>
+          <li><a href="contacts.html">☎️ Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Связаться</h4>
+        <ul>
+          <li><a href="mailto:hello@flora.ru">✉️ hello@flora.ru</a></li>
+          <li><a href="tel:+74951234567">☎️ +7 (495) 123-45-67</a></li>
+          <li>🕰️ Ежедневно, 09:00–21:00</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Адрес</h4>
+        <p>📍 Москва, ул. Цветочная, 15</p>
+        <a href="catalog.html" class="btn-footer">Каталог</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Flora. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- ПОДКЛЮЧАЕМ JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Flora</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА (такая же, как на главной) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">🌸 Flora</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" class="active">Каталог</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="#" class="btn-header">Корзина (0)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    
+    <!-- ЗАГОЛОВОК КАТАЛОГА -->
+    <section class="catalog-title-section">
+      <div class="section-title" style="margin-bottom: 30px;">
+        <h2>Наш каталог</h2>
+        <p>Свежие цветы и авторские композиции на любой вкус.</p>
+      </div>
+    </section>
+
+    <!-- ПАНЕЛЬ ПОИСКА И СОРТИРОВКИ -->
+    <section class="catalog-controls">
+      <div class="container">
+        <!-- Поиск -->
+        <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию (например, 'пионы')...">
+        
+        <!-- Выпадающие списки -->
+        <div class="filters">
+          <select id="sortPrice" class="filter-select">
+            <option value="default">По умолчанию</option>
+            <option value="asc">Сначала дешевле</option>
+            <option value="desc">Сначала дороже</option>
+          </select>
+
+          <select id="sortQuantity" class="filter-select">
+            <option value="default">По количеству</option>
+            <option value="asc">Меньше цветов</option>
+            <option value="desc">Больше цветов</option>
+          </select>
+
+          <select id="sortType" class="filter-select">
+            <option value="all">Все цветы</option>
+            <option value="roses">Розы</option>
+            <option value="peonies">Пионы</option>
+            <option value="tulips">Тюльпаны</option>
+            <option value="mix">Миксы</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- СЕТКА ТОВАРОВ -->
+    <section class="catalog-section">
+      <div class="catalog-grid" id="productGrid">
+        
+        <!-- Карточка 1 -->
+        <div class="card product-card" data-name="нежность пионы" data-price="3500" data-quantity="15" data-type="peonies">
+          <img src="img/15 пионов.jpg" alt="Букет пионов">
+          <div class="card-body">
+            <h3>Нежность</h3>
+            <p class="card-desc">15 пионовидных роз в пастельной упаковке.</p>
+            <div class="card-footer">
+              <span class="price" data-value="3500">3 500 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="card product-card" data-name="классика розы" data-price="4200" data-quantity="25" data-type="roses">
+          <img src="img/25 роз.jpg" alt="Букет роз">
+          <div class="card-body">
+            <h3>Классика</h3>
+            <p class="card-desc">25 красных роз премиум-класса с зеленью.</p>
+            <div class="card-footer">
+              <span class="price" data-value="4200">4 200 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="card product-card" data-name="весеннее утро тюльпаны" data-price="2100" data-quantity="35" data-type="tulips">
+          <img src="img/35 тюльпанов.jpeg" alt="Букет тюльпанов">
+          <div class="card-body">
+            <h3>Весеннее утро</h3>
+            <p class="card-desc">Микс из 35 разноцветных тюльпанов.</p>
+            <div class="card-footer">
+              <span class="price" data-value="2100">2 100 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="card product-card" data-name="розовый закат розы" data-price="4800" data-quantity="51" data-type="roses">
+          <img src="img/51 роза в стильной шляпной коробке.jpeg" alt="Розы">
+          <div class="card-body">
+            <h3>Розовый закат</h3>
+            <p class="card-desc">51 роза в стильной шляпной коробке.</p>
+            <div class="card-footer">
+              <span class="price" data-value="4800">4 800 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="card product-card" data-name="белое облако пионы" data-price="5600" data-quantity="20" data-type="peonies">
+          <img src="img/20 белоснежных пионов.jpeg" alt="Пионы">
+          <div class="card-body">
+            <h3>Белое облако</h3>
+            <p class="card-desc">20 белоснежных пионов.</p>
+            <div class="card-footer">
+              <span class="price" data-value="5600">5 600 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 6 -->
+        <div class="card product-card" data-name="солнечный день тюльпаны" data-price="1800" data-quantity="25" data-type="tulips">
+          <img src="img/25 желтых тюльпанов.jpeg" alt="Тюльпаны">
+          <div class="card-body">
+            <h3>Солнечный день</h3>
+            <p class="card-desc">25 желтых тюльпанов.</p>
+            <div class="card-footer">
+              <span class="price" data-value="1800">1 800 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 7 -->
+        <div class="card product-card" data-name="микс нежность пионы тюльпаны" data-price="3900" data-quantity="25" data-type="mix">
+          <img src="img/Пионы и тюльпаны в пастельных тонах.jpeg" alt="Микс">
+          <div class="card-body">
+            <h3>Микс Нежность</h3>
+            <p class="card-desc">Пионы и тюльпаны в пастельных тонах.</p>
+            <div class="card-footer">
+              <span class="price" data-value="3900">3 900 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 8 -->
+        <div class="card product-card" data-name="красное сердце розы" data-price="6500" data-quantity="101" data-type="roses">
+          <img src="img/101 роза в большой коробке.jpeg" alt="Розы">
+          <div class="card-body">
+            <h3>Красное сердце</h3>
+            <p class="card-desc">101 роза в большой коробке.</p>
+            <div class="card-footer">
+              <span class="price" data-value="6500">6 500 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 9 -->
+        <div class="card product-card" data-name="пудровый рассвет пионы" data-price="3200" data-quantity="11" data-type="peonies">
+          <img src="img/11 нежных пионов.jpg" alt="Пионы">
+          <div class="card-body">
+            <h3>Пудровый рассвет</h3>
+            <p class="card-desc">11 нежных пионов.</p>
+            <div class="card-footer">
+              <span class="price" data-value="3200">3 200 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 10 -->
+        <div class="card product-card" data-name="весенний ветер тюльпаны" data-price="2500" data-quantity="45" data-type="tulips">
+          <img src="img/45 белых тюльпанов.jpg" alt="Тюльпаны">
+          <div class="card-body">
+            <h3>Весенний ветер</h3>
+            <p class="card-desc">45 белых тюльпанов.</p>
+            <div class="card-footer">
+              <span class="price" data-value="2500">2 500 ₽</span>
+              <a href="#" class="btn-card">В корзину</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="index.html" class="logo">🌸 Flora</a>
+        <p>Создаем настроение с помощью цветов. Свежие букеты каждый день с доставкой по Москве.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">🏠 Главная</a></li>
+          <li><a href="catalog.html">🧺 Каталог</a></li>
+          <li><a href="delivery.html">🚗 Доставка</a></li>
+          <li><a href="contacts.html">☎️ Контакты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Связаться</h4>
+        <ul>
+          <li><a href="mailto:hello@flora.ru">✉️ hello@flora.ru</a></li>
+          <li><a href="tel:+74951234567">☎️ +7 (495) 123-45-67</a></li>
+          <li>🕰️ Ежедневно, 09:00–21:00</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Адрес</h4>
+        <p>📍 Москва, ул. Цветочная, 15</p>
+        <a href="catalog.html" class="btn-footer">Каталог</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Flora. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- ПОДКЛЮЧАЕМ JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
