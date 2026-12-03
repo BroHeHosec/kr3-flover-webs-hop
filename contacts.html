@@ -9,70 +9,69 @@
 </head>
 <body>
 
-  <!-- ШАПКА -->
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="logo">🌸 Flora</a>
-      <nav class="main-nav">
+      <a href="index.html" class="logo" aria-label="Flora — на главную">🌸 Flora</a>
+      <nav class="main-nav" aria-label="Основная навигация">
         <ul>
           <li><a href="index.html">Главная</a></li>
           <li><a href="catalog.html">Каталог</a></li>
           <li><a href="delivery.html">Доставка</a></li>
-          <li><a href="contacts.html" class="active">Контакты</a></li>
-          <li><a href="#" class="btn-header">Корзина (0)</a></li>
+          <li><a href="contacts.html" class="active" aria-current="page">Контакты</a></li>
+          <li><button type="button" class="btn-header" aria-label="Корзина, товаров: 0">Корзина (0)</button></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="main-content">
+  <main id="main" class="main-content">
 
-    <!-- БЛОК "КАК НАС НАЙТИ" -->
-    <section class="contacts-section">
+    <section class="contacts-section" aria-labelledby="contacts-title">
       <div class="section-title">
-        <h2>Как нас найти</h2>
+        <h1 id="contacts-title">Как нас найти</h1>
         <p>Мы всегда рады помочь вам и подобрать идеальный букет.</p>
       </div>
 
       <div class="contacts-container">
-        <!-- Левая колонка: Контактная информация -->
         <div class="contact-info-card">
-          <h3>Контактная информация</h3>
+          <h2>Контактная информация</h2>
           
           <div class="contact-item">
-            <div class="contact-icon">📍</div>
+            <div class="contact-icon" aria-hidden="true">📍</div>
             <div class="contact-text">
-              <h4>Адрес магазина</h4>
+              <h3>Адрес магазина</h3>
               <p>Москва, ул. Цветочная, 15</p>
             </div>
           </div>
 
           <div class="contact-item">
-            <div class="contact-icon">📞</div>
+            <div class="contact-icon" aria-hidden="true">📞</div>
             <div class="contact-text">
-              <h4>Телефон</h4>
+              <h3>Телефон</h3>
               <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
             </div>
           </div>
 
           <div class="contact-item">
-            <div class="contact-icon">✉️</div>
+            <div class="contact-icon" aria-hidden="true">✉️</div>
             <div class="contact-text">
-              <h4>Электронная почта</h4>
+              <h3>Электронная почта</h3>
               <p><a href="mailto:hello@flora.ru">hello@flora.ru</a></p>
             </div>
           </div>
 
           <div class="contact-item">
-            <div class="contact-icon">🕒</div>
+            <div class="contact-icon" aria-hidden="true">🕒</div>
             <div class="contact-text">
-              <h4>Режим работы</h4>
+              <h3>Режим работы</h3>
               <p>Ежедневно, 09:00–21:00</p>
             </div>
           </div>
 
           <div class="contact-socials">
-            <h4>Способы связи</h4>
+            <h3>Способы связи</h3>
             <div class="social-buttons">
               <a href="#" class="btn-social">Чат на сайте</a>
               <a href="#" class="btn-social">Telegram</a>
@@ -81,32 +80,30 @@
           </div>
         </div>
 
-        <!-- Правая колонка: Карта -->
         <div class="contact-map">
-          <!-- Вставка Яндекс.Карты (Москва, ВДНХ для примера) -->
           <iframe src="https://yandex.ru/map-widget/v1/?ll=37.632893%2C55.825710&z=14&pt=37.632893,55.825710,pm2rdl" 
-                  width="100%" height="100%" frameborder="0" allowfullscreen="true">
+                  width="100%" height="100%" frameborder="0" allowfullscreen="true"
+                  title="Карта: Москва, ул. Цветочная, 15"
+                  loading="lazy">
           </iframe>
         </div>
       </div>
     </section>
 
-    <!-- БЛОК С ЧАСТЫМИ ВОПРОСАМИ (АККОРДЕОН) -->
-    <section class="faq-section">
+    <section class="faq-section" aria-labelledby="faq-title">
       <div class="section-title">
-        <h2>Частые вопросы</h2>
+        <h2 id="faq-title">Частые вопросы</h2>
         <p>Ответы на то, что чаще всего спрашивают наши клиенты.</p>
       </div>
 
       <div class="faq-container">
         
-        <!-- Вопрос 1 (Открыт по умолчанию) -->
         <div class="faq-item active">
-          <button class="faq-question">
+          <button class="faq-question" aria-expanded="true" aria-controls="faq-answer-1">
             Как сохранить букет свежим как можно дольше?
-            <span class="faq-icon">▼</span>
+            <span class="faq-icon" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-1">
             <p>Чтобы цветы радовали вас как можно дольше, мы рекомендуем:</p>
             <ul>
               <li><strong>Подрежьте стебли:</strong> острым ножом под углом 45 градусов перед тем, как поставить в воду.</li>
@@ -116,46 +113,42 @@
           </div>
         </div>
 
-        <!-- Вопрос 2 -->
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
             Можно ли заказать доставку цветов на конкретное время?
-            <span class="faq-icon">▼</span>
+            <span class="faq-icon" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-2" hidden>
             <p>Да, при оформлении заказа вы можете выбрать удобный интервал доставки (с точностью до 2 часов). Если вам нужна срочная доставка ко времени (например, на 8 утра к 8 Марта), пожалуйста, укажите это в комментарии к заказу, и наш менеджер свяжется с вами для подтверждения.</p>
           </div>
         </div>
 
-        <!-- Вопрос 3 -->
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
             Что делать, если цветы из букета завяли слишком быстро?
-            <span class="faq-icon">▼</span>
+            <span class="faq-icon" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-3" hidden>
             <p>Мы гарантируем свежесть наших букетов минимум 3 дня (при соблюдении рекомендаций по уходу). Если цветы завяли раньше, пожалуйста, пришлите фото букета нашему менеджеру в течение 48 часов после получения. Мы заменим букет на новый или вернем деньги.</p>
           </div>
         </div>
 
-        <!-- Вопрос 4 -->
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
             Можно ли изменить или отменить заказ?
-            <span class="faq-icon">▼</span>
+            <span class="faq-icon" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-4" hidden>
             <p>Вы можете отменить или изменить заказ не позднее чем за 12 часов до начала выбранного интервала доставки. Свяжитесь с нами по телефону или в мессенджерах, и мы все исправим.</p>
           </div>
         </div>
 
-        <!-- Вопрос 5 -->
         <div class="faq-item">
-          <button class="faq-question">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
             Есть ли у вас корпоративные скидки?
-            <span class="faq-icon">▼</span>
+            <span class="faq-icon" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-answer">
+          <div class="faq-answer" id="faq-answer-5" hidden>
             <p>Да, мы работаем с компаниями по договору. Для регулярных заказов (оформление офиса, поздравления сотрудников) действуют специальные условия и скидки. Напишите нам на почту, и мы подготовим индивидуальное предложение.</p>
           </div>
         </div>
@@ -165,11 +158,10 @@
 
   </main>
 
-  <!-- ПОДВАЛ -->
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-col">
-        <a href="index.html" class="logo">🌸 Flora</a>
+        <a href="index.html" class="logo" aria-label="Flora — на главную">🌸 Flora</a>
         <p>Создаем настроение с помощью цветов. Свежие букеты каждый день с доставкой по Москве.</p>
       </div>
       <div class="footer-col">
@@ -200,7 +192,7 @@
     </div>
   </footer>
 
-  <!-- ПОДКЛЮЧАЕМ JS -->
+  <script src="js/products.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>

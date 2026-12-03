@@ -1,9 +1,8 @@
 /* =========================================
    АДАПТИВНЫЕ СТИЛИ (Mobile First)
-   Здесь только медиазапросы от меньшего к большему
+   Медиазапросы от меньшего к большему
    ========================================= */
 
-/* --- Планшеты (от 768px) --- */
 /* --- Планшеты (от 768px) --- */
 @media (min-width: 768px) {
   /* Шапка */
@@ -22,7 +21,7 @@
     font-size: 16px;
   }
 
-  .btn-header {
+  button.btn-header {
     padding: 10px 20px;
     font-size: 16px;
   }
@@ -47,7 +46,6 @@
     font-size: 18px;
   }
 
-  /* ИСПРАВЛЕНИЕ КАРТИНКИ В БАННЕРЕ */
   .hero-image {
     flex: 1;
     display: flex;
@@ -56,9 +54,9 @@
   }
 
   .hero-image img {
-    max-height: 500px; 
+    max-height: 500px;
     width: 100%;
-    object-fit: cover; 
+    object-fit: cover;
     border-radius: 20px;
   }
 
@@ -92,9 +90,8 @@
     margin-bottom: 40px;
   }
 
-  /* ВОЗВРАЩАЕМ ДИНАМИКУ ДЛЯ ССЫЛОК В ПОДВАЛЕ */
   .footer-col ul li {
-    overflow: visible; /* Разрешаем выезд за границы */
+    overflow: visible;
   }
 
   .footer-col ul a {
@@ -207,7 +204,7 @@
   /* Контакты в 2 колонки */
   .contacts-container {
     display: flex;
-    align-items: stretch; 
+    align-items: stretch;
     gap: 30px;
   }
 
@@ -232,7 +229,7 @@
   .delivery-info {
     flex: 1;
     position: sticky;
-    top: 100px; 
+    top: 100px;
   }
 
   .delivery-info h1 {
@@ -244,6 +241,7 @@
     padding: 40px;
   }
 
+  .contact-info-card h2,
   .contact-info-card h3 {
     font-size: 24px;
   }
@@ -259,7 +257,7 @@
 
 /* --- Большие экраны (от 1200px) --- */
 @media (min-width: 1200px) {
-  /* Если понадобятся специфичные стили для широких мониторов */
+  /* Специфичные стили для широких мониторов (при необходимости) */
 }
 
 /* Возвращаем анимацию для ПК */
@@ -268,13 +266,13 @@
     transition: all 0.3s ease;
   }
   .footer-col ul a:hover {
-    color: #f2b8c6 !important; 
-    transform: translateX(8px) !important; 
+    color: #f2b8c6 !important;
+    transform: translateX(8px) !important;
   }
   .footer-col ul a::before {
     content: '';
     position: absolute;
-    left: -15px; 
+    left: -15px;
     top: 50%;
     transform: translateY(-50%);
     width: 6px;
@@ -285,7 +283,22 @@
     transition: all 0.3s ease;
   }
   .footer-col ul a:hover::before {
-    opacity: 1; 
-    left: -8px; 
+    opacity: 1;
+    left: -8px;
+  }
+}
+
+/* =========================================
+   A11Y: уменьшение анимации для пользователей,
+   которые предпочитают меньше движения
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
