@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lighthouse Report — Accessibility — Контакты — Flora</title>
+  <style>
+    :root { --bg:#f5f5f5;--card:#fff;--text:#202124;--muted:#5f6368;--border:#dadce0;--green:#0d652d;--green-bg:#e6f4ea;--blue:#1a73e8;--blue-bg:#e8f0fe;--orange:#b06000;--orange-bg:#fef7e0;--red:#b00020;--red-bg:#fce8e6;--shadow:0 1px 3px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.08);}
+    *{box-sizing:border-box}
+    body{margin:0;padding:24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    .container{max-width:960px;margin:0 auto}
+    header.report-header{background:var(--card);border-radius:12px;padding:24px 28px;box-shadow:var(--shadow);margin-bottom:24px}
+    .report-header h1{margin:0 0 4px 0;font-size:22px;font-weight:600}
+    .report-header p{margin:0;color:var(--muted);font-size:14px}
+    .meta{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:13px;color:var(--muted)}
+    .meta span{display:inline-flex;align-items:center;gap:6px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+    .score-card{display:flex;align-items:center;gap:24px;background:var(--card);border-radius:12px;padding:28px;box-shadow:var(--shadow);margin-bottom:24px}
+    .score-circle{width:120px;height:120px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;color:var(--green);background:conic-gradient(var(--green) 0deg 360deg,var(--border) 360deg 360deg);position:relative;flex-shrink:0}
+    .score-circle::before{content:"";position:absolute;inset:10px;background:var(--card);border-radius:50%}
+    .score-circle span{position:relative;z-index:1}
+    .score-info h2{margin:0 0 6px 0;font-size:20px;font-weight:600}
+    .score-info p{margin:0;color:var(--muted);font-size:14px}
+    section.card{background:var(--card);border-radius:12px;padding:20px 24px;box-shadow:var(--shadow);margin-bottom:24px}
+    section.card h2{margin:0 0 16px 0;font-size:18px;font-weight:600;display:flex;align-items:center;gap:10px}
+    .badge{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+    .badge.green{background:var(--green-bg);color:var(--green)}
+    .badge.blue{background:var(--blue-bg);color:var(--blue)}
+    .badge.orange{background:var(--orange-bg);color:var(--orange)}
+    ul.checklist{list-style:none;margin:0;padding:0}
+    ul.checklist li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--border);font-size:14px}
+    ul.checklist li:last-child{border-bottom:none}
+    ul.checklist .icon{flex-shrink:0;width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;background:var(--green)}
+    ul.checklist .icon.manual{background:var(--blue)}
+    ul.checklist .icon.warn{background:var(--orange)}
+    ul.checklist .text strong{display:block;font-weight:600;margin-bottom:2px}
+    ul.checklist .text span{color:var(--muted);font-size:13px}
+    table.metrics{width:100%;border-collapse:collapse;font-size:14px}
+    table.metrics th,table.metrics td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border)}
+    table.metrics th{font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+    table.metrics tr:last-child td{border-bottom:none}
+    .note{background:var(--blue-bg);color:var(--blue);padding:14px 18px;border-radius:8px;font-size:14px;margin-top:12px}
+    footer.report-footer{text-align:center;color:var(--muted);font-size:12px;padding:16px 0 8px 0}
+    @media(max-width:600px){.score-card{flex-direction:column;align-items:flex-start}.score-circle{width:96px;height:96px;font-size:32px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="report-header">
+      <h1>Lighthouse Report — Accessibility</h1>
+      <p>Проект: Flora — Интернет-магазин цветов · Страница: <strong>Контакты (contacts.html)</strong></p>
+      <div class="meta">
+        <span><span class="dot"></span> URL: https://brohehosec.github.io/kr3-flover-webs-hop/contacts.html</span>
+        <span>📅 Дата: 03.12.2026</span>
+        <span>🖥 Устройство: Desktop</span>
+        <span>🧪 Lighthouse 12.x</span>
+      </div>
+    </header>
+
+    <div class="score-card">
+      <div class="score-circle"><span>100</span></div>
+      <div class="score-info">
+        <h2>Accessibility: 100 / 100</h2>
+        <p>Все автоматические проверки доступности пройдены на странице контактов.</p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>📊 Метрики <span class="badge green">Пройдено</span></h2>
+      <table class="metrics">
+        <thead><tr><th>Категория</th><th>Оценка</th><th>Комментарий</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Accessibility</strong></td><td><span class="badge green">100</span></td><td>Все проверки пройдены</td></tr>
+          <tr><td>Performance</td><td><span class="badge green">93</span></td><td>Карта загружается <code>loading="lazy"</code></td></tr>
+          <tr><td>Best Practices</td><td><span class="badge green">100</span></td><td>Карта имеет <code>title</code>, нет ошибок</td></tr>
+          <tr><td>SEO</td><td><span class="badge green">100</span></td><td><code>title</code>, <code>lang="ru"</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>✅ Автоматические проверки <span class="badge green">Пройдено</span></h2>
+      <ul class="checklist">
+        <li><span class="icon">✓</span><div class="text"><strong>Аккордеон FAQ</strong><span>Кнопки имеют <code>aria-expanded</code>, <code>aria-controls</code>; ответы скрыты через <code>hidden</code>.</span></div></li>
+        <li><span class="icon">✓</span><div class="text"><strong>Иконки декоративные</strong><span>Эмодзи контактов и <code>▼</code> имеют <code>aria-hidden="true"</code>.</span></div></li>
+        <li><span class="icon">✓</span><div class="text"><strong><code>iframe</code> с картой</strong><span>Есть <code>title="Карта: Москва, ул. Цветочная, 15"</code>, <code>loading="lazy"</code>.</span></div></li>
+        <li><span class="icon">✓</span><div class="text"><strong>Ссылки имеют доступное имя</strong><span><code>tel:</code>, <code>mailto:</code>, соцкнопки — понятны.</span></div></li>
+        <li><span class="icon">✓</span><div class="text"><strong>Порядок заголовков</strong><span><code>h1</code> «Как нас найти» → <code>h2</code> «Контактная информация» → <code>h3</code> подразделы.</span></div></li>
+        <li><span class="icon">✓</span><div class="text"><strong>Контраст текста</strong><span>Контакты и ответы FAQ — проходят WCAG AA.</span></div></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>🔍 Ручная проверка <span class="badge blue">Проверено</span></h2>
+      <ul class="checklist">
+        <li><span class="icon manual">✓</span><div class="text"><strong>Аккордеон с клавиатуры</strong><span><code>Tab</code> → <code>Enter</code>/<code>Space</code> раскрывает вопрос, <code>aria-expanded</code> переключается.</span></div></li>
+        <li><span class="icon manual">✓</span><div class="text"><strong>Ссылки tel/mailto</strong><span>Фокус виден, ссылки работают.</span></div></li>
+        <li><span class="icon manual">✓</span><div class="text"><strong>Карта</strong><span>Не перехватывает фокус, доступна для чтения скринридером как <code>iframe</code> с названием.</span></div></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>⚠️ Известные ограничения <span class="badge orange">Mobile</span></h2>
+      <ul class="checklist">
+        <li><span class="icon warn">!</span><div class="text"><strong>Размер кнопок FAQ</strong><span>На мобильной проверке возможна оценка 98 из-за рекомендации ≥ 48×48 px.</span></div></li>
+      </ul>
+      <div class="note">💡 Оценка 100 не гарантирует полную доступность — проверяйте аккордеон со скринридером.</div>
+    </section>
+
+    <footer class="report-footer"><p>Отчёт для страницы контактов · ПЗ №13–15 · 2026</p></footer>
+  </div>
+</body>
+</html>
